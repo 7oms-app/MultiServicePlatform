@@ -1,0 +1,17 @@
+MultiServicePlatform Backend
+
+Version: 1.0
+
+Modules:
+- Authentication
+- Providers
+- Services
+- Bookings
+- Messaging
+- Notifications
+- Favorites
+- Followers
+- Analytics
+- AI Insights
+- Admin Panel
+- Finance
